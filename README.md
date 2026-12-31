@@ -80,16 +80,8 @@ full month of data.
 ecommerce-funnel-analysis/
 ├── data/              # raw dataset (not pushed - see .gitignore)
 ├── notebooks/         # exploration notebook (01_exploration.ipynb)
-├── outputs/           # cleaned dataset export
+├── outputs/           # cleaned dataset export (not pushed - see .gitignore)
 ├── dashboards/        # Power BI dashboard (.pbix) and screenshot
 └── README.md
 ```
 
-## Dashboard
-
-![alt text](Dashboard_Image.png)
-
-## Dashboard
-
-*Interactive dashboard with KPIs, funnel segmentation, category/brand 
-breakdowns, and a Summary/Dashboard toggle view.*
